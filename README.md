@@ -88,11 +88,30 @@ This board has the parts used by modern open-source ESC firmware: a fast Cortex-
 
 The design is complete and the board has not been manufactured or tested yet. The current rating depends on cooling and on copper thickness, so treat the shunt range as the sensing limit, not as a continuous rating.
 
-## Related
+## More projects
 
-- [**UART to CAN GPS adapter**](https://github.com/Prateek-elec/uart-to-can-gps-adapter): another small drone board, made in EasyEDA Pro.
-- [**ArduPilot Log Doctor**](https://github.com/Prateek-elec/ardupilot-log-doctor): finds motor noise in flight logs and suggests harmonic-notch settings, including ESC-RPM mode.
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/custom-flight-controller-pcb"><img src="https://raw.githubusercontent.com/Prateek-elec/custom-flight-controller-pcb/main/docs/banner.png" alt="STM32F405 flight controller"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/custom-flight-controller-pcb">STM32F405 flight controller</a></b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/ardupilot-log-doctor"><img src="https://raw.githubusercontent.com/Prateek-elec/ardupilot-log-doctor/main/docs/banner.png" alt="ArduPilot Log Doctor"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/ardupilot-log-doctor">ArduPilot Log Doctor</a></b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/uart-to-can-gps-adapter"><img src="https://raw.githubusercontent.com/Prateek-elec/uart-to-can-gps-adapter/main/docs/banner.png" alt="UART-to-CAN GPS adapter"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/uart-to-can-gps-adapter">UART-to-CAN GPS adapter</a></b></sub></td>
+</tr>
+</table>
 
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+---
+
+<div align="center">
+
+### Found this useful?
+
+**Drop a ⭐ so more builders find it, and share it with someone who'd build one.**
+
+[![Share on X](https://img.shields.io/badge/share%20on-X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/intent/tweet?text=Single-channel%20BLDC%20ESC%2C%20open%20source%20on%20GitHub&url=https%3A%2F%2Fgithub.com%2FPrateek-elec%2Fsingle-channel-bldc-esc)
+[![Share on LinkedIn](https://img.shields.io/badge/share%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2FPrateek-elec%2Fsingle-channel-bldc-esc)
+[![Follow](https://img.shields.io/badge/follow-@Prateek--elec-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Prateek-elec)
+
+</div>
