@@ -88,6 +88,31 @@ This board has the parts used by modern open-source ESC firmware: a fast Cortex-
 
 The design is complete and the board has not been manufactured or tested yet. The current rating depends on cooling and on copper thickness, so treat the shunt range as the sensing limit, not as a continuous rating.
 
+## Applications
+
+- Driving a BLDC motor in a drone, wing or robot
+- Learning ESC design: gate drive, shunt sensing, back-EMF
+- Base for sensorless or FOC firmware experiments
+
+## FAQ
+
+<details><summary><b>Why STM32G431?</b></summary>
+
+It has fast comparators, op-amps and timers that suit motor control, and is used by modern open ESC firmware.
+
+</details>
+
+<details><summary><b>Why 12 MOSFETs?</b></summary>
+
+Two in parallel per switch lowers resistance and heat at high current.
+
+</details>
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **BLDC ESC PCB** · **STM32G431 ESC** · **DRV8300 ESC** · **open source ESC hardware** · **brushless motor controller PCB** · **AM32 ESC**.
+
+
 ## More projects
 
 <table>
